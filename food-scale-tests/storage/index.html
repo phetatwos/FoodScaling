@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Storage test</title></head><body>
+<main data-ui="storage-page">
+<a data-ui="storage-page-home" href="../index.html">Home</a>
+<p><input data-ui="storage-page-name" placeholder="Type anything"> <button data-ui="storage-page-add" data-action="save an entry">Save</button></p>
+<p data-ui="storage-page-status" data-shows="result or error"></p>
+<ul data-ui="storage-page-list" data-shows="saved entries"></ul>
+<button data-ui="storage-page-export" data-action="download a backup file">Export</button>
+<p>Import replaces all entries: <input type="file" accept=".json,application/json" data-ui="storage-page-import" data-action="restore a backup file"></p>
+</main><script type="module" src="/src/ui/storage.ts"></script></body></html>

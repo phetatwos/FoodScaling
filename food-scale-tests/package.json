@@ -1,0 +1,4 @@
+{"name":"food-scale","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"tsc && vite build"},
+"dependencies":{"@paddleocr/paddleocr-js":"0.4.2","onnxruntime-web":"1.31.1","tesseract.js":"^6.0.1"},
+"devDependencies":{"@types/web-bluetooth":"^0.0.20","typescript":"~5.6.3","vite":"^6.0.0"}}

@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Label scanner test</title></head><body>
+<main data-ui="scanner-page">
+<a data-ui="scanner-page-home" href="../index.html">Home</a>
+<p><select data-ui="scanner-page-engine" data-action="choose the reader"><option value="paddle">PaddleOCR</option><option value="tesseract">Tesseract</option></select>
+<button data-ui="scanner-page-start" data-action="start or stop the camera">Start camera</button></p>
+<div class="view" data-ui="scanner-page-view"><video data-ui="scanner-page-video" playsinline muted></video><div class="guide" data-ui="scanner-page-guide" data-shows="only this area is read"></div></div>
+<p>Or read a photo: <input type="file" accept="image/*" capture="environment" data-ui="scanner-page-photo" data-action="read one photo"></p>
+<p data-ui="scanner-page-status" data-shows="loading, read time or error"></p>
+<ul data-ui="scanner-page-fields" data-shows="values found; tap a row to reset it"></ul>
+<pre data-ui="scanner-page-raw" data-shows="text from the last read"></pre>
+</main><script type="module" src="/src/ui/scanner.ts"></script></body></html>
