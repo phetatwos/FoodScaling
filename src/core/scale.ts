@@ -17,7 +17,7 @@ export class Scale {
       filters: [{ namePrefix: 'ES-SNG01' }],
       optionalServices: [0x1a10],
     });
-    device.addEventListener('gattserverdisconnected', () => this.events.disconnect(), { once: true });
+    device.addEventListener('gattserverdisconnected', () => this.events.disconnect());
     const server = await device.gatt!.connect();
     const service = await server.getPrimaryService(0x1a10);
     this.command = await service.getCharacteristic(0x1a11);
